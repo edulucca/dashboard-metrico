@@ -1,0 +1,17 @@
+# catalog-info.yaml — repo myorg/dashboard-metrico
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dashboard-metrico
+  title: Dashboard Executivo (Superset)
+  description: Interface web para visualização de KPIs e relatórios pela diretoria.
+  tags: [react, superset, frontend, bi]
+  annotations:
+    github.com/project-slug: myorg/dashboard-metrico
+spec:
+  type: website
+  lifecycle: production
+  owner: group:squad-data-analytics
+  system: data-analytics
+  consumesApis:
+    - openapi-relatorios
